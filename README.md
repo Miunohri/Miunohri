@@ -1,9 +1,9 @@
-## Hi there! 👋
+## Hi! :D
 
-I'm a Software Engineering student with a background in Fine Arts, currently building my skills in software development and exploring AI-driven applications.
+I just graduated with a Software Engineering degree and I also have a background in Fine Arts. I'm currently building my skills in software development
 
-💻 I'm interested in software engineering, AI, and full-stack development
+I'm interested in software engineering, AI, and full-stack development
 
-🌱 I'm currently learning and building projects with Java, Spring Boot, Angular, and more
+I'm currently learning and building projects with Java, Android Studio, Spring Boot, Angular, and more
 
-🐶 Fun fact: I have 2 dogs!
+Fun fact: I have 2 dogs named Mocha and Latte ^-^
